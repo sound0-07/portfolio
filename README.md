@@ -35,3 +35,7 @@ portfolio/
 
 - 이메일: hansol13084@gmail.com
 - GitHub: https://github.com/sound0-07/portfolio
+
+## 제작
+
+이 사이트는 [Claude](https://claude.ai)(Anthropic)의 도움을 받아 제작했습니다.
